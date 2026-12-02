@@ -25,7 +25,7 @@ people = [
 ]
 
 while True:
-    first_name = input("შეიყვანეთ საახელი: ").strip().lower()
+    first_name = input("შეიყვანეთ საახელი: ").lower()
     if first_name == "stop":
         break
 
@@ -34,7 +34,7 @@ while True:
         print("სახელი არ არის სიაში.")
         continue
 
-    last_name = input("შეიყვანეთ გვარი: ").strip().lower()
+    last_name = input("შეიყვანეთ გვარი: ").lower()
     if last_name == "stop":
         break
 
